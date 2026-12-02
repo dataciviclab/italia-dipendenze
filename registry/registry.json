@@ -2,7 +2,7 @@
   "schema_version": 2,
   "repo": "italia-dipendenze",
   "source_repo": "dataciviclab/italia-dipendenze",
-  "updated_at": "2026-11-24",
+  "updated_at": "2026-12-02",
   "gcs": {
     "clean": "year",
     "prefix": "italia_dipendenze/"
@@ -101,7 +101,7 @@
         "comext_oil__mart_comext_oil_partners"
       ],
       "last_run": {
-        "at": "2026-11-24T23:16:58.214863+00:00",
+        "at": "2026-12-02T01:20:28.644146+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -196,7 +196,7 @@
         "comtrade_bilateral__mart_trade_balance"
       ],
       "last_run": {
-        "at": "2026-11-24T23:17:28.022302+00:00",
+        "at": "2026-12-02T01:20:40.554022+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -302,7 +302,7 @@
         "eurostat_nrg_bal_c__mart_energy_final_consumption"
       ],
       "last_run": {
-        "at": "2026-11-24T23:18:41.745643+00:00",
+        "at": "2026-12-02T01:22:17.119508+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -370,7 +370,7 @@
         "fao_fertilizer_consumption__mart_fertilizer_consumption"
       ],
       "last_run": {
-        "at": "2026-11-24T23:18:50.399753+00:00",
+        "at": "2026-12-02T01:22:22.125990+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -393,13 +393,111 @@
         "start": 1990,
         "end": 2024
       },
+      "columns": [
+        {
+          "name": "year",
+          "type": "INTEGER",
+          "role": "dimension",
+          "semantic_type": "year"
+        },
+        {
+          "name": "resource",
+          "type": "VARCHAR",
+          "role": "dimension"
+        },
+        {
+          "name": "physical_id_pct",
+          "type": "DOUBLE",
+          "role": "metric"
+        },
+        {
+          "name": "domestic_share_pct",
+          "type": "DOUBLE",
+          "role": "metric"
+        },
+        {
+          "name": "physical_volume",
+          "type": "DOUBLE",
+          "role": "metric"
+        },
+        {
+          "name": "physical_unit",
+          "type": "VARCHAR",
+          "role": "dimension"
+        },
+        {
+          "name": "total_import_value_usd",
+          "type": "DOUBLE",
+          "role": "metric"
+        },
+        {
+          "name": "import_unit_value_usd_per_kg",
+          "type": "DOUBLE",
+          "role": "metric"
+        },
+        {
+          "name": "hhi",
+          "type": "DOUBLE",
+          "role": "metric"
+        },
+        {
+          "name": "concentration_level",
+          "type": "VARCHAR",
+          "role": "dimension"
+        },
+        {
+          "name": "top1_supplier",
+          "type": "VARCHAR",
+          "role": "dimension"
+        },
+        {
+          "name": "top1_share_pct",
+          "type": "DOUBLE",
+          "role": "metric"
+        },
+        {
+          "name": "top3_share_pct",
+          "type": "DOUBLE",
+          "role": "metric"
+        },
+        {
+          "name": "top5_share_pct",
+          "type": "DOUBLE",
+          "role": "metric"
+        },
+        {
+          "name": "num_suppliers",
+          "type": "BIGINT",
+          "role": "metric"
+        },
+        {
+          "name": "data_source",
+          "type": "VARCHAR",
+          "role": "dimension"
+        },
+        {
+          "name": "data_quality",
+          "type": "VARCHAR",
+          "role": "dimension"
+        },
+        {
+          "name": "source",
+          "type": "VARCHAR",
+          "role": "dimension"
+        },
+        {
+          "name": "method",
+          "type": "VARCHAR",
+          "role": "dimension"
+        }
+      ],
       "mart_refs": [
         "resource_dependency_compose__mart_resource_dependency",
         "resource_dependency_compose__mart_energy_vs_trade",
         "resource_dependency_compose__mart_refined_dependency"
       ],
       "last_run": {
-        "at": "2026-11-24T23:18:50.987539+00:00",
+        "at": "2026-12-02T01:22:22.616104+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -531,5 +629,11 @@
     }
   ],
   "checks": [],
-  "codelists": []
+  "codelists": [
+    "freq",
+    "nrg_bal",
+    "obs_flag",
+    "siec",
+    "unit"
+  ]
 }
