@@ -101,7 +101,7 @@
         "comext_oil__mart_comext_oil_partners"
       ],
       "last_run": {
-        "at": "2026-12-02T01:20:28.644146+00:00",
+        "at": "2026-12-20T10:52:57.143599+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -196,7 +196,7 @@
         "comtrade_bilateral__mart_trade_balance"
       ],
       "last_run": {
-        "at": "2026-12-02T01:20:40.554022+00:00",
+        "at": "2026-12-20T10:53:18.983815+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -302,7 +302,7 @@
         "eurostat_nrg_bal_c__mart_energy_final_consumption"
       ],
       "last_run": {
-        "at": "2026-12-02T01:22:17.119508+00:00",
+        "at": "2026-12-20T10:54:10.721528+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -370,7 +370,7 @@
         "fao_fertilizer_consumption__mart_fertilizer_consumption"
       ],
       "last_run": {
-        "at": "2026-12-02T01:22:22.125990+00:00",
+        "at": "2026-12-20T10:54:17.083121+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -497,7 +497,7 @@
         "resource_dependency_compose__mart_refined_dependency"
       ],
       "last_run": {
-        "at": "2026-12-02T01:22:22.616104+00:00",
+        "at": "2026-12-20T10:54:17.582455+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
