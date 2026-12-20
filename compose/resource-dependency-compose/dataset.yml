@@ -5,7 +5,7 @@ dataset:
   name: "resource_dependency_compose"
   source_id: "dataciviclab_composite"
   tags: [dipendenze, risorse, compose, energia, commercio, agricoltura]
-  category: economia-reale
+  category: economia
   description: "Italy Resource & Dependency Map — joins energy balance, bilateral trade, and fertilizer consumption"
   years: [2026]
   time_coverage:
@@ -46,6 +46,7 @@ mart:
         min_rows: 1
       mart_energy_vs_trade:
         required_columns: [year, product, physical_id_pct, trade_hhi, import_unit_value_usd_per_kg, top1_supplier, data_quality]
+        primary_key: [year, resource]
         min_rows: 1
       mart_refined_dependency:
         required_columns: [year, resource, physical_id_pct, import_value_eur, import_unit_value_eur_per_kg, hhi, top1_supplier, risk_profile]

@@ -51,6 +51,7 @@ clean:
       - product_group
       - flow
       - partner_code
+    primary_key: [year, product_group, flow, partner_code]
 
 mart:
   tables:
