@@ -185,6 +185,7 @@ clean:
       - year
       - product
       - indicator
+    primary_key: [year, product, indicator]
 
 mart:
   tables:

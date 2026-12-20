@@ -2,7 +2,7 @@
   "schema_version": 2,
   "repo": "italia-dipendenze",
   "source_repo": "dataciviclab/italia-dipendenze",
-  "updated_at": "2026-12-02",
+  "updated_at": "2026-12-20",
   "gcs": {
     "clean": "year",
     "prefix": "italia_dipendenze/"
@@ -119,7 +119,7 @@
         "esportazioni",
         "comtrade"
       ],
-      "category": "commercio",
+      "category": "economia",
       "period": {
         "start": 2020,
         "end": 2024
@@ -204,7 +204,7 @@
     {
       "slug": "eurostat_nrg_bal_c",
       "name": "Eurostat Nrg Bal C",
-      "description": "Complete energy balances — Italy physical flows by SIEC product (imports, exports, production)",
+      "description": "Complete energy balances — Italy physical flows and final consumption by SIEC product",
       "source_id": "eurostat",
       "tags": [
         "energia",
@@ -319,7 +319,7 @@
         "fao",
         "italia"
       ],
-      "category": "agricoltura",
+      "category": "economia",
       "period": {
         "start": 2018,
         "end": 2023
@@ -388,7 +388,7 @@
         "commercio",
         "agricoltura"
       ],
-      "category": "economia-reale",
+      "category": "economia",
       "period": {
         "start": 1990,
         "end": 2024
@@ -544,7 +544,11 @@
       "dataset": "comtrade_bilateral",
       "table": "mart_trade_balance",
       "layout": "year",
-      "year": 2026
+      "year": 2026,
+      "primary_key": [
+        "year",
+        "resource"
+      ]
     },
     {
       "slug": "comtrade_bilateral__mart_trade_bilateral",
@@ -564,7 +568,11 @@
       "dataset": "comtrade_bilateral",
       "table": "mart_trade_concentration",
       "layout": "year",
-      "year": 2026
+      "year": 2026,
+      "primary_key": [
+        "year",
+        "resource"
+      ]
     },
     {
       "slug": "eurostat_nrg_bal_c__mart_energy_balance",
@@ -603,7 +611,11 @@
       "dataset": "resource_dependency_compose",
       "table": "mart_energy_vs_trade",
       "layout": "year",
-      "year": 2026
+      "year": 2026,
+      "primary_key": [
+        "year",
+        "resource"
+      ]
     },
     {
       "slug": "resource_dependency_compose__mart_refined_dependency",

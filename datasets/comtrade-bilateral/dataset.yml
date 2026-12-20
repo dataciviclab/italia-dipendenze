@@ -5,7 +5,7 @@ dataset:
   name: "comtrade_bilateral"
   source_id: "un_comtrade"
   tags: [commercio, bilaterale, hs6, importazioni, esportazioni, comtrade]
-  category: commercio
+  category: economia
   description: "Bilateral merchandise trade by HS6 product code — Italy (reporter 380)"
   years: [2026]
   time_coverage:
@@ -46,6 +46,7 @@ clean:
       - year
       - hs_code
       - flow
+    primary_key: [year, hs_code, partner_code, flow]
 
 mart:
   tables:
@@ -67,9 +68,11 @@ mart:
         min_rows: 10
       mart_trade_concentration:
         required_columns: [year, resource, import_net_wgt_kg, import_unit_value_usd_per_kg, hhi, top1_supplier, top1_share_pct, hhi_change, trend_status]
+        primary_key: [year, resource]
         min_rows: 1
       mart_trade_balance:
         required_columns: [year, resource, import_value_usd, import_net_wgt_kg, import_unit_value_usd_per_kg, export_value_usd, export_net_wgt_kg, export_unit_value_usd_per_kg, balance_usd, trade_position]
+        primary_key: [year, resource]
         min_rows: 1
 
 validation:

@@ -5,7 +5,7 @@ dataset:
   name: "fao_fertilizer_consumption"
   source_id: "faostat"
   tags: [agricoltura, fertilizzanti, consumo, fao, italia]
-  category: agricoltura
+  category: economia
   description: "Fertilizer consumption by nutrient — Italy (FAO RFN dataset via OWID)"
   years: [2026]
   time_coverage:
@@ -43,7 +43,8 @@ clean:
     min_rows: 3
     not_null:
       - year
-      - total_fertilizer_consumption_tonnes
+      - total_consumption_tonnes
+    primary_key: [year]
 
 mart:
   tables:
