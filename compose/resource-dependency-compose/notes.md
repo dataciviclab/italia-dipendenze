@@ -19,6 +19,6 @@ Compose mart-only che unisce i clean/mart dei dataset del repo:
 ## Qualità e caveat
 
 - `physical_id_pct` è la **dipendenza netta** `(import − export) / disponibilità` (non il rapporto lordo import/disponibilità); i prodotti secondari usano la produzione delle trasformazioni (`TO`).
-- Unità fisiche eterogenee: `physical_unit` distingue `KTOE` (energia) da `TONNES` (fertilizzanti).
+- Unità fisiche eterogenee: `physical_unit` vale `KTOE` (869 righe) o `TONNES` (6 righe) ed è `NULL` in 31 righe `trade_only` senza volume fisico (metalli e una riga fertilizzanti).
 - `data_quality` distingue `verified` (entrambi i lati verificati), `partial` (uno dei due) e `constructed`; i NULL restano espliciti (non zero).
 - `DISTILLATI_MEDI` aggrega gasolio+jet+olio combustibile per confrontarlo con il commercio HS6 `271019`; il dettaglio CN8 è in `mart_refined_dependency`.

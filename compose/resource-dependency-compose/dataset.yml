@@ -45,7 +45,7 @@ mart:
         primary_key: [year, resource]
         min_rows: 1
       mart_energy_vs_trade:
-        required_columns: [year, product, physical_id_pct, trade_hhi, import_unit_value_usd_per_kg, top1_supplier, data_quality]
+        required_columns: [year, product, resource, physical_id_pct, trade_hhi, import_unit_value_usd_per_kg, top1_supplier, data_quality]
         primary_key: [year, resource]
         min_rows: 1
       mart_refined_dependency:

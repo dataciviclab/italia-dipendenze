@@ -204,7 +204,7 @@
     {
       "slug": "eurostat_nrg_bal_c",
       "name": "Eurostat Nrg Bal C",
-      "description": "Complete energy balances — Italy physical flows by SIEC product (imports, exports, production)",
+      "description": "Complete energy balances — Italy physical flows and final consumption by SIEC product",
       "source_id": "eurostat",
       "tags": [
         "energia",

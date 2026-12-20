@@ -15,7 +15,7 @@ Script: `scripts/fetch_comtrade.py` (richiede `COMTRADE_SUBSCRIPTION_KEY`).
 
 ## Qualità e caveat
 
-- Valori in **USD** (`primary_value_usd`); peso netto in **kg** (`net_wgt_kg`); il prezzo unitario è `valore / peso` e resta NULL quando il peso manca/non è disponibile.
+- Valori in **USD** (`primary_value_usd`); peso netto in **kg** (`net_wgt_kg`); il prezzo unitario è `valore / peso`. In `mart_trade_bilateral` `unit_value_usd_per_kg` è forzato a `NULL` per `hs_code = 2716` (energia elettrica: 88 righe, tutte con peso 10–12 kg), escluso dal calcolo.
 - Le 14 risorse (`gas_pipeline`, `gas_lng`, `gpl`, `petrolio_greggio`, `benzina`, `distillati_medi`, `fertilizzanti`, `rame`, `terre_rare`, `litio`, `cobalto`, `alluminio`, `ferro_acciaio`, `elettricita`) sono mappate a uno o più codici HS6 in `scripts/fetch_comtrade.py`; il gas è separato in pipeline/LNG/GPL.
 - Nessun NULL nelle colonne correnti di `net_wgt_kg`, `primary_value_usd`, `hs_code_name`, `partner_name`.
 
