@@ -16,9 +16,6 @@ from lab_connectors.duckdb.queries import (
 from lab_connectors.duckdb.queries import (
     load_mart_table as _load_mart_table,
 )
-from lab_connectors.duckdb.queries import (
-    query_clean as _query_clean,
-)
 from lab_connectors.formatters import fmt_num, fmt_pct, fmt_usd
 from lab_connectors.registry import load_registry
 
@@ -291,12 +288,6 @@ def load_refined_dependency() -> pd.DataFrame:
     return load_mart(COMPOSE_SLUG, "mart_refined_dependency")
 
 
-@st.cache_data(ttl=3600, show_spinner=False)
-def query(slug: str, sql: str, years: tuple[int, ...] = (TOOLKIT_YEAR,)) -> pd.DataFrame:
-    """SQL sul clean layer (anni toolkit, non anni dati)."""
-    return _query_clean(slug, sql, list(years), prefix=PREFIX, local_root=LOCAL_ROOT)
-
-
 def year_slice(df: pd.DataFrame, year: int) -> pd.DataFrame:
     if df is None or df.empty or "year" not in df.columns:
         return pd.DataFrame()
@@ -339,7 +330,6 @@ __all__ = [
     "load_trade_concentration",
     "position_label",
     "product_label",
-    "query",
     "resource_label",
     "risk_label",
     "year_slice",
