@@ -2,7 +2,7 @@
   "schema_version": 2,
   "repo": "italia-dipendenze",
   "source_repo": "dataciviclab/italia-dipendenze",
-  "updated_at": "2026-12-20",
+  "updated_at": "2026-12-31",
   "gcs": {
     "clean": "year",
     "prefix": "italia_dipendenze/"
@@ -101,7 +101,7 @@
         "comext_oil__mart_comext_oil_partners"
       ],
       "last_run": {
-        "at": "2026-12-20T10:52:57.143599+00:00",
+        "at": "2026-12-31T10:33:43.470504+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -193,10 +193,11 @@
       "mart_refs": [
         "comtrade_bilateral__mart_trade_bilateral",
         "comtrade_bilateral__mart_trade_concentration",
-        "comtrade_bilateral__mart_trade_balance"
+        "comtrade_bilateral__mart_trade_balance",
+        "comtrade_bilateral__mart_trade_partners"
       ],
       "last_run": {
-        "at": "2026-12-20T10:53:18.983815+00:00",
+        "at": "2026-12-31T10:33:56.768590+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -302,7 +303,7 @@
         "eurostat_nrg_bal_c__mart_energy_final_consumption"
       ],
       "last_run": {
-        "at": "2026-12-20T10:54:10.721528+00:00",
+        "at": "2026-12-31T10:35:54.816527+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -370,7 +371,7 @@
         "fao_fertilizer_consumption__mart_fertilizer_consumption"
       ],
       "last_run": {
-        "at": "2026-12-20T10:54:17.083121+00:00",
+        "at": "2026-12-31T10:36:00.330262+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -497,7 +498,7 @@
         "resource_dependency_compose__mart_refined_dependency"
       ],
       "last_run": {
-        "at": "2026-12-20T10:54:17.582455+00:00",
+        "at": "2026-12-31T10:36:00.923141+00:00",
         "year": 2026,
         "status": "SUCCESS"
       }
@@ -572,6 +573,19 @@
       "primary_key": [
         "year",
         "resource"
+      ]
+    },
+    {
+      "slug": "comtrade_bilateral__mart_trade_partners",
+      "dataset": "comtrade_bilateral",
+      "table": "mart_trade_partners",
+      "layout": "year",
+      "year": 2026,
+      "primary_key": [
+        "year",
+        "resource",
+        "flow",
+        "partner_code"
       ]
     },
     {
