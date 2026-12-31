@@ -56,10 +56,13 @@ mart:
       sql: "sql/mart_trade_concentration.sql"
     - name: "mart_trade_balance"
       sql: "sql/mart_trade_balance.sql"
+    - name: "mart_trade_partners"
+      sql: "sql/mart_trade_partners.sql"
   required_tables:
     - "mart_trade_bilateral"
     - "mart_trade_concentration"
     - "mart_trade_balance"
+    - "mart_trade_partners"
   validate:
     table_rules:
       mart_trade_bilateral:
@@ -74,6 +77,11 @@ mart:
         required_columns: [year, resource, import_value_usd, import_net_wgt_kg, import_unit_value_usd_per_kg, export_value_usd, export_net_wgt_kg, export_unit_value_usd_per_kg, balance_usd, trade_position]
         primary_key: [year, resource]
         min_rows: 1
+      mart_trade_partners:
+        required_columns: [year, resource, flow, flow_label, partner_code, partner_name, value_usd, net_wgt_kg, unit_value_usd_per_kg, share_pct]
+        primary_key: [year, resource, flow, partner_code]
+        not_null: [year, resource, flow, partner_code, value_usd, share_pct]
+        min_rows: 10
 
 validation:
   fail_on_error: true

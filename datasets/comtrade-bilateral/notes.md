@@ -24,3 +24,4 @@ Script: `scripts/fetch_comtrade.py` (richiede `COMTRADE_SUBSCRIPTION_KEY`).
 - `mart_trade_bilateral` — `[year, hs_code, partner_code, flow]`: valore, peso netto e prezzo unitario.
 - `mart_trade_concentration` — `[year, resource]`: HHI, quote top-1/3/5, variazione HHI e `trend_status` per risorsa e anno.
 - `mart_trade_balance` — `[year, resource]`: import/export, saldo e `trade_position`.
+- `mart_trade_partners` — `[year, resource, flow, partner_code]`: valore, peso, prezzo e quota per partner (aggregato sugli HS6 della risorsa; simmetrico di `mart_comext_oil_partners`).
