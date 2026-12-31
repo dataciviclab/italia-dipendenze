@@ -63,6 +63,10 @@ MART_CONTRACTS = {
             "min_rows": 1,
             "required_columns": ["year", "resource", "import_value_usd", "import_unit_value_usd_per_kg", "export_value_usd", "balance_usd", "trade_position"],
         },
+        "mart_trade_partners": {
+            "min_rows": 10,
+            "required_columns": ["year", "resource", "flow", "flow_label", "partner_code", "partner_name", "value_usd", "net_wgt_kg", "unit_value_usd_per_kg", "share_pct"],
+        },
     },
     "comext_oil": {
         "mart_comext_oil_concentration": {
